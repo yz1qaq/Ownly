@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.playwright-mcp/
+.dbg/
+.pycache-check/
+.DS_Store
+*.log
+/tmp/
+*.tmp
+
+# Local screenshots / design checks
+/ownly-*.png
+
+# Local runtime and generated files
+backend/.venv/
+backend/.pycache/
+backend/__pycache__/
+backend/.env
+backend/config.py
+backend/logs/
+backend/data/
+
+# Local frontend configuration
+ownly.config.js
